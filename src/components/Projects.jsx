@@ -49,12 +49,13 @@ const Projects = () => {
         Here are the projects I worked on...
       </h2>
       <div ref={containerRef} className="container flex flex-col justify-around items-center gap-[3rem] xl:gap-[4rem]">
+
         <ProjectCard
-          image={portfolio}
-          heading="Personal Portfolio Website"
-          repoLink="https://github.com/ankanaghosh2001/portfolio2.0"
-          liveLink="https://ankana-ghosh.netlify.app/"
-          body="This is a personal portfolio website created using React, TailwindCSS and VantaJS."
+          image={polaroid}
+          heading="Pretty Polaroid - A Themed Photobooth Web App"
+          repoLink="https://github.com/ankanaghosh2001/polaroid-camera"
+          liveLink="https://pretty-polaroid.vercel.app/"
+          body="Pretty Polaroid is a browser-based multi-themed photobooth that lets you capture photos from your camera and turn them into cozy, Polaroid-style shots with tints and stickers — all in the browser, powered by Next.js, TypeScript, Tailwind CSS and Shadcn UI."
         />
 
         <ProjectCard
@@ -65,11 +66,11 @@ const Projects = () => {
         />
 
         <ProjectCard
-          image={polaroid}
-          heading="Pretty Polaroid - A Themed Photobooth Web App"
-          repoLink="https://github.com/ankanaghosh2001/polaroid-camera"
-          liveLink="https://pretty-polaroid.vercel.app/"
-          body="Pretty Polaroid is a browser-based multi-themed photobooth that lets you capture photos from your camera and turn them into cozy, Polaroid-style shots with tints and stickers — all in the browser, powered by Next.js, TypeScript, Tailwind CSS and Shadcn UI."
+          image={portfolio}
+          heading="Personal Portfolio Website"
+          repoLink="https://github.com/ankanaghosh2001/portfolio2.0"
+          liveLink="https://ankana-ghosh.netlify.app/"
+          body="This is a personal portfolio website created using React, TailwindCSS and VantaJS."
         />
 
         <ProjectCard
