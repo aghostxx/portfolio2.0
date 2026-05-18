@@ -4,6 +4,7 @@ import portfolio from "../assets/portfolio_website.png";
 import polaroid from "../assets/pretty_polaroid_website.png";
 import bus_reservation from "../assets/bus_reservation_website.png";
 import sar_img_col from "../assets/SAR_image_colorisation.png";
+import oisync_website from "../assets/oisync_website.png";
 import { gsap } from "gsap";
 import { useGSAP } from "@gsap/react";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -54,6 +55,13 @@ const Projects = () => {
           repoLink="https://github.com/ankanaghosh2001/portfolio2.0"
           liveLink="https://ankana-ghosh.netlify.app/"
           body="This is a personal portfolio website created using React, TailwindCSS and VantaJS."
+        />
+
+        <ProjectCard
+          image={oisync_website}
+          heading="OiSync Landing Page and Documentation Website"
+          liveLink="https://oisync.com"
+          body="The landing page and documentation website for OiSync, an AI memory synchronization platform. Built using Next.js, Tailwind CSS and Shadcn UI."
         />
 
         <ProjectCard

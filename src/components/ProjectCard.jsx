@@ -11,8 +11,8 @@ const ProjectCard = (props) => {
         {props.heading}
       </div>
       <div className="links animated-text flex justify-around items-center gap-[1.2rem]">
-        <a href={props.repoLink}><FaGithub size={30}/></a>
-        <a href={props.liveLink}><FaGlobe size={30}/></a>
+        <a href={props.repoLink} target='_blank' className={`${props.repoLink ? 'visible' : 'hidden'}`}><FaGithub size={30}/></a>
+        <a href={props.liveLink} target='_blank' className={`${props.liveLink ? 'visible' : 'hidden'}`}><FaGlobe size={30}/></a>
       </div>
       <div className="content animated-text px-2 xl:px-5 xl:text-md">
         {props.body}
