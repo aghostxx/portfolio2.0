@@ -55,7 +55,7 @@ const Projects = () => {
           heading="Pretty Polaroid - A Themed Photobooth Web App"
           repoLink="https://github.com/ankanaghosh2001/polaroid-camera"
           liveLink="https://pretty-polaroid.vercel.app/"
-          body="Pretty Polaroid is a browser-based multi-themed photobooth that lets you capture photos from your camera and turn them into cozy, Polaroid-style shots with tints and stickers — all in the browser, powered by Next.js, TypeScript, Tailwind CSS and Shadcn UI."
+          body="Pretty Polaroid is a browser-based multi-themed photobooth that lets you capture photos from your camera and turn them into cozy, Polaroid-style shots with tints and stickers — all in the browser. Powered by Next.js, TypeScript, Tailwind CSS, Shadcn UI, Jest, React Testing Library, Playwright and Vercel."
         />
 
         <ProjectCard

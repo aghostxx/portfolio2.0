@@ -63,7 +63,10 @@ const Skills = () => {
             "GSAP",
             "Bootstrap",
             "Material UI",
-            "Shadcn UI"
+            "Shadcn UI",
+            "Jest",
+            "React Testing Library",
+            "Playwright"
           ]}
         />
         <SkillCard
