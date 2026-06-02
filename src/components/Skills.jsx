@@ -48,7 +48,7 @@ const Skills = () => {
       </h2>
       <div
         ref={containerRef}
-        className="container flex flex-col xl:flex-row justify-around items-center lg:items-baseline-last xl:items-baseline gap-[2rem] p-6"
+        className="container mx-auto flex flex-col xl:flex-row justify-around items-center lg:items-baseline-last xl:items-baseline gap-[2rem] p-6"
       >
         <SkillCard
           heading="Frontend"

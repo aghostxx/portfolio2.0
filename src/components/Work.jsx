@@ -44,7 +44,7 @@ const Work = () => {
       <h2 ref={headingRef} className="font-poppins pt-[5rem] pb-[3rem] pl-[2rem] pr-[2rem] text-center text-2xl md:text-4xl font-medium tracking-wider animated-text">
         My Work Experience...
       </h2>
-      <div ref={containerRef} className="container flex flex-col xl:flex-row justify-around items-center gap-[3rem] xl:gap-0">
+      <div ref={containerRef} className="container mx-auto flex flex-col xl:flex-row justify-around items-center gap-[3rem] xl:gap-0">
         <WorkCard image={tcsLogo} title="Assistant System Engineer" company="Tata Consultancy Services" duration="August, 2025 - Present"/>
       </div>
     </section>

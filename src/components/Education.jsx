@@ -54,7 +54,7 @@ const Education = () => {
       <h2 ref={headingRef} className="font-poppins pt-[5rem] pb-[3rem] text-center text-2xl md:text-4xl font-medium tracking-wider animated-text">
         Where I studied...
       </h2>
-      <div className="container flex flex-col justify-center items-center gap-[4rem]">
+      <div className="container mx-auto flex flex-col justify-center items-center gap-[4rem]">
         <div ref={lineRef} className="verticalLine w-[3px] bg-white h-max flex flex-col items-center gap-[4rem]">
           <div className="group flex items-center">
             <EducationCard heading="Secondary School (Class 10)" instituteName="Debiswari Vidya Niketan" passingYear="2018" marks="89.8%"/>
