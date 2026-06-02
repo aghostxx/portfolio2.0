@@ -93,7 +93,7 @@ const Contact = () => {
         </h2>
         <div
           ref={formRef}
-          className="container flex justify-center items-center"
+          className="container mx-auto flex justify-center items-center"
         >
           <form
             onSubmit={handleSubmit(sendEmail)}
