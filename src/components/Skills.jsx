@@ -53,16 +53,13 @@ const Skills = () => {
         <SkillCard
           heading="Frontend"
           skillsList={[
-            "HTML5",
-            "CSS3",
+            "HTML5/CSS3",
             "JavaScript",
             "TypeScript",
             "React",
             "Next.js",
-            "Tailwind",
+            "TailwindCSS",
             "GSAP",
-            "Bootstrap",
-            "Material UI",
             "Shadcn UI",
             "Jest",
             "React Testing Library",
@@ -73,7 +70,7 @@ const Skills = () => {
           heading="Backend"
           skillsList={["Node.js", "Express.js", "PHP", "REST APIs"]}
         />
-        <SkillCard heading="Databases" skillsList={["MySQL", "SQL", "PL/SQL", "MongoDB"]} />
+        <SkillCard heading="Databases" skillsList={["MySQL", "PL/SQL", "MongoDB"]} />
         <SkillCard
           heading="Programming Languages"
           skillsList={["C", "Java", "Python"]}
@@ -87,17 +84,10 @@ const Skills = () => {
             "Netlify",
             "Vercel",
             "Render",
-            "Railway",
             "Vite",
-            "Figma",
-            "Eclipse",
-            "IntelliJ"
+            "Figma"
           ]}
         />
-        {/* <SkillCard
-          heading="Currently Exploring"
-          skillsList={[]}
-        /> */}
         <SkillCard
           heading="Linguistic Skills"
           skillsList={["Bengali", "English", "Hindi"]}

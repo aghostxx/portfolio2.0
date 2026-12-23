@@ -77,7 +77,7 @@ const AboutMe = () => {
           className="h-[17rem] w-[17rem] md:h-[20rem] md:w-[20rem] xl:h-[27rem] xl:w-[27rem] shadow-xl rounded-full"
         />
         <div ref={iconsRef} className="social-contacts flex justify-around items-center gap-[1.5rem]">
-          <a href="https://github.com/ankanaghosh2001" target="_blank"><FaGithub className="text-2xl md:text-4xl"/></a>
+          <a href="https://github.com/aghostxx" target="_blank"><FaGithub className="text-2xl md:text-4xl"/></a>
           <a href="https://www.linkedin.com/in/ankana-ghosh/" target="_blank"><FaLinkedin className="text-2xl md:text-4xl"/></a>
           <a href="mailto:ankanaghosh1111@gmail.com" target="_blank"><IoMail className="text-2xl md:text-4xl"/></a>
           <a href="https://drive.google.com/file/d/1I1B2ePoJGxW37zjuNXOCUJS8hpovXq55/view?usp=drive_link" target="_blank"><button className="px-3 py-1.5 text-xs md:px-4 md:py-2.5 text-[1rem] font-poppins font-bold hover:bg-black hover:text-pink-300 border-2 border-pink-300 hover:shadow-[0_0_10px_#ff7ac7] rounded-3xl transition-all hover:text-shadow-[0_0_5px_#a30b63] bg-pink-300 text-black text-shadow-none cursor-pointer">My Resume</button></a>

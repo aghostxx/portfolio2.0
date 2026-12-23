@@ -2,6 +2,7 @@ import React, {useRef} from "react";
 import ProjectCard from "./ProjectCard";
 import portfolio from "../assets/portfolio_website.png";
 import polaroid from "../assets/pretty_polaroid_website.png";
+import devPulse from "../assets/devPulse.png";
 import bus_reservation from "../assets/bus_reservation_website.png";
 import sar_img_col from "../assets/SAR_image_colorisation.png";
 import oisync_website from "../assets/oisync_website.png";
@@ -51,9 +52,17 @@ const Projects = () => {
       <div ref={containerRef} className="container mx-auto flex flex-col justify-around items-center gap-[3rem] xl:gap-[4rem]">
 
         <ProjectCard
+          image={devPulse}
+          heading="DevPulse - A Developer Analytics Dashboard"
+          repoLink="https://github.com/aghostxx/devPulse"
+          liveLink="https://dev-pulse-io.vercel.app/"
+          body="DevPulse is a developer analytics dashboard that brings GitHub stats, language breakdowns, and LeetCode stats into one clean, unified workspace. Built using Next.js, TypeScript, Tailwind CSS, Shadcn UI, Tanstack Query, PostgreSQL, Prisma ORM, Auth0, Recharts and Vercel."
+        />
+
+        <ProjectCard
           image={polaroid}
           heading="Pretty Polaroid - A Themed Photobooth Web App"
-          repoLink="https://github.com/ankanaghosh2001/polaroid-camera"
+          repoLink="https://github.com/aghostxx/polaroid-camera"
           liveLink="https://pretty-polaroid.vercel.app/"
           body="Pretty Polaroid is a browser-based multi-themed photobooth that lets you capture photos from your camera and turn them into cozy, Polaroid-style shots with tints and stickers — all in the browser. Powered by Next.js, TypeScript, Tailwind CSS, Shadcn UI, Jest, React Testing Library, Playwright and Vercel."
         />
@@ -68,7 +77,7 @@ const Projects = () => {
         <ProjectCard
           image={portfolio}
           heading="Personal Portfolio Website"
-          repoLink="https://github.com/ankanaghosh2001/portfolio2.0"
+          repoLink="https://github.com/aghostxx/portfolio2.0"
           liveLink="https://ankana-ghosh.netlify.app/"
           body="This is a personal portfolio website created using React, TailwindCSS and VantaJS."
         />
@@ -76,7 +85,7 @@ const Projects = () => {
         <ProjectCard
           image={bus_reservation}
           heading="Bus.Anywhere - Bus Ticket and Seat Reservation Website"
-          repoLink="https://github.com/ankanaghosh2001/bus_reservation_system"
+          repoLink="https://github.com/aghostxx/bus_reservation_system"
           liveLink="https://bus-anywhere.netlify.app/"
           body="Bus.Anywhere is a full-stack bus ticket booking application built for learning and showcase — with user registration, seat selection, real-time seat availability, downloadable ticket, and user ticket history views."
         />

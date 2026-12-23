@@ -45,7 +45,7 @@ const Work = () => {
         My Work Experience...
       </h2>
       <div ref={containerRef} className="container mx-auto flex flex-col xl:flex-row justify-around items-center gap-[3rem] xl:gap-0">
-        <WorkCard image={tcsLogo} title="Assistant System Engineer" company="Tata Consultancy Services" duration="August, 2025 - Present"/>
+        <WorkCard image={tcsLogo} title="Assistant System Engineer" company="Tata Consultancy Services" duration="August, 2025 - September, 2026"/>
       </div>
     </section>
   );
